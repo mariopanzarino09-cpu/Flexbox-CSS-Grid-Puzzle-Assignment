@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox & CSS Grid Puzzle Assignment</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #eef2f7;
+      color: #333;
+      padding: 20px;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .grid-page-container {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      grid-template-rows: auto 1fr;
+      gap: 20px;
+      max-width: 1100px;
+      width: 100%;
+    }
+
+    .grid-section-header {
+      grid-column: 1 / span 2;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .grid-section-header h1 {
+      font-size: 1.8rem;
+    }
+
+    .grid-section-sidebar {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      border-top: 5px solid #2a5298;
+    }
+
+    .grid-section-sidebar h2 {
+      font-size: 1.3rem;
+      color: #1e3c72;
+      margin-bottom: 15px;
+    }
+
+    .meta-list {
+      list-style: none;
+    }
+
+    .meta-list li {
+      margin-bottom: 15px;
+      font-size: 0.95rem;
+    }
+
+    .meta-list strong {
+      color: #2a5298;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .grid-section-puzzle {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .puzzle-flex-container {
+      display: flex;
+      flex-wrap: wrap;
+      width: 600px;
+      height: 600px;
+      border: 4px dashed #cbd5e1;
+      background-color: #f8fafc;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .puzzle-piece {
+      flex: 0 0 25%;
+      width: 25%;
+      height: 25%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .faulty-piece {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="grid-page-container">
+
+    <header class="grid-section-header">
+      <div>
+        <h1>Flexbox & Grid Puzzle Arena</h1>
+        <p>Demonstrating modern CSS structures and layouts</p>
+      </div>
+    </header>
+
+    <aside class="grid-section-sidebar">
+      <h2>Project Ledger</h2>
+      <ul class="meta-list">
+        <li>
+          <strong>Student Architect:</strong>
+          Alex Morgan
+        </li>
+        <li>
+          <strong>Selected Specimen:</strong>
+          Puzzle Set 1
+        </li>
+        <li>
+          <strong>Completion Date:</strong>
+          June 25, 2026
+        </li>
+      </ul>
+    </aside>
+
+    <main class="grid-section-puzzle">
+      <div class="puzzle-flex-container">
+        
+        <img src="images/puzzle1_A.jpg" alt="Piece A" class="puzzle-piece">
+        <img src="images/puzzle1_B.jpg" alt="Piece B" class="puzzle-piece">
+        <img src="images/puzzle1_C.jpg" alt="Piece C" class="puzzle-piece">
+        <img src="images/puzzle1_D.jpg" alt="Piece D" class="puzzle-piece">
+
+        <img src="images/puzzle1_E.jpg" alt="Piece E" class="puzzle-piece">
+        <img src="images/puzzle1_F.jpg" alt="Piece F" class="puzzle-piece">
+        <img src="images/puzzle1_G.jpg" alt="Piece G" class="puzzle-piece">
+        <img src="images/puzzle1_H.jpg" alt="Piece H" class="puzzle-piece">
+
+        <img src="images/puzzle1_I.jpg" alt="Piece I" class="puzzle-piece">
+        <img src="images/puzzle1_J.jpg" alt="Piece J" class="puzzle-piece">
+        <img src="images/puzzle1_K.jpg" alt="Piece K" class="puzzle-piece">
+        <img src="images/puzzle1_L.jpg" alt="Piece L" class="puzzle-piece">
+
+        <img src="images/puzzle1_M.jpg" alt="Piece M" class="puzzle-piece">
+        <img src="images/puzzle1_N.jpg" alt="Piece N" class="puzzle-piece">
+        <img src="images/puzzle1_O.jpg" alt="Piece O" class="puzzle-piece">
+        <img src="images/puzzle1_P.jpg" alt="Piece P" class="puzzle-piece">
+
+        <img src="images/puzzle1_Q.jpg" alt="Faulty Piece Q" class="puzzle-piece faulty-piece">
+
+      </div>
+    </main>
+
+  </div>
+
+</body>
+</html>
